@@ -1,0 +1,305 @@
+:root {
+  /*color*/
+  --nav-color: black;
+  --button-color: yellow;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  padding-top: 50px;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: yellow;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#aboutus,
+#home,
+#products {
+  margin-bottom: 10rem;
+  scroll-margin-top: 5rem;
+
+}
+
+#aboutus {
+  padding-top: .5rem;
+}
+
+/*nav*/
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: .5rem 1.2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  border-bottom: 0.0625rem solid #e5e5e5;
+}
+
+nav img {
+  width: 130px;
+  height: 25px;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+  gap: 4em;
+  text-align: center;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--nav-color);
+  font-weight: 900;
+  font-size: 1.1rem;
+}
+
+
+/*about*/
+#home {
+  background-image: url('image/backgroundimg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 600px;
+  width: 100%;
+  gap: 1rem;
+}
+
+#home p {
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: yellow;
+}
+
+#home button {
+  padding: .5em 1.5em;
+  background-color: var(--button-color);
+  border: none;
+  border-radius: .5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transform-origin: center;
+}
+
+#home button:active {
+  transform: scale(1.2);
+}
+
+/*products*/
+#products {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+
+#prdType {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.prd img {
+  width: 100%;
+  max-height: 240px;
+  display: block;
+}
+
+.prd {
+  border: 0.0625rem solid #e5e5e5;
+  border-radius: .5rem;
+  overflow: hidden;
+}
+
+.prd h3,
+p {
+  padding: .5rem 1rem;
+}
+
+/*about us*/
+#aboutus h2,
+#aboutus p:first-child {
+  margin-bottom: .5rem;
+}
+
+#aboutus h2,
+#aboutus p:last-child {
+  text-align: center;
+}
+
+#aboutus p:last-child {
+  font-size: 1.2rem;
+  font-weight: 900;
+}
+
+/*preview*/
+#prdPreview {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.prdMod {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 60%;
+  height: 50%;
+  position: relative;
+  background-color: rgb(231, 228, 228);
+}
+
+.prdMod img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+}
+
+.prdClose {
+  position: absolute;
+  top: 0;
+  right: 1rem;
+  font-size: 2rem;
+}
+
+@media(max-width:426px) {
+  nav {
+    padding: .3rem .3rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+
+  h3 {
+    font-size: .5rem;
+    line-height: .6rem;
+  }
+
+  p {
+    font-size: .5rem;
+    line-height: 1.6;
+  }
+
+  #aboutus,
+  #home,
+  #products {
+    margin-bottom: 3rem;
+    scroll-margin-top: 5rem;
+  }
+
+  nav img {
+    width: 120px;
+    height: 20px;
+  }
+
+  nav ul li {
+    gap: 1em;
+  }
+
+  nav ul li a {
+    font-size: .7rem;
+  }
+
+  /*home*/
+  #home button {
+    padding: .5em 1em;
+    font-size: .7rem;
+  }
+
+  /*products*/
+  .prd h3,
+  p {
+    padding: .5rem .5rem;
+  }
+
+  /*about*/
+  #aboutus p:last-child {
+    font-size: 1rem;
+    font-weight: 500;
+  }
+
+}
+
+@media(max-width:320px) {
+  nav {
+    padding: .3rem .3rem;
+  }
+
+  nav ul li a {
+    font-size: .7rem;
+  }
+
+  nav img {
+    width: 120px;
+    height: 15px;
+  }
+
+  nav ul {
+    gap: 2em;
+  }
+
+
+}
